@@ -1,0 +1,1 @@
+[Google OAuth](https://medium.com/@maartendebaecke2/mern-stack-implementing-sign-in-with-google-made-easy-9bfdfe00d21c)
